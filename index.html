@@ -370,6 +370,19 @@ html:not(.js) .tray{display:none}.fly{position:absolute;left:0;top:0;z-index:9;p
 @media (min-width:900px){.hphone{margin-bottom:-240px}.cs .mega{font-size:min(4.4vw,56px)}.cs .hl{white-space:nowrap}}
 .ob .it{height:100%}.hcard .stk.s1{top:auto;bottom:4%;left:2%;rotate:-10deg}@media (min-width:600px){.hcard .stk.s1{bottom:44%;left:5%}}
 @media (max-width:599px){.hcard .stk.s1{bottom:1.5%;font-size:13px;padding:5px 9px;rotate:-6deg}}
+/* guides: covers stand on a shelf, the chosen one opens in the phone */
+.gd{position:relative;display:grid;gap:14px;justify-items:center}.gd>.gh1{justify-self:stretch}.gd .mega{margin-bottom:6px}
+.gph{position:relative;width:min(50vw,236px);aspect-ratio:540/1168;border-radius:30px;background:var(--frame);padding:6px;box-sizing:content-box;box-shadow:inset 0 0 0 2px #5D4855}
+.gsc{position:relative;width:100%;height:100%;border-radius:24px;overflow:hidden;background:#fff}
+.gsc>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;visibility:hidden}.gsc>.on{visibility:visible}
+.gcap{font-size:20px;font-weight:800;letter-spacing:-.02em;line-height:1.2;margin:0;text-align:center;min-height:1.2em}
+.gsh{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;align-items:end;width:100%;max-width:460px;padding:12px}.gsh::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12px;border-radius:6px;background:#8A6B4F}
+.gsh button{display:block;border-radius:8px;overflow:hidden;box-shadow:0 0 0 2px #141414;background:#fff;transform-origin:50% 100%;transition:translate .35s cubic-bezier(.3,1.6,.5,1),box-shadow .2s}.gsh button:nth-child(odd){height:84px}.gsh button:nth-child(even){height:74px}
+.gsh img{width:100%;height:100%;object-fit:cover;object-position:top}.gsh button[aria-pressed=true]{translate:0 -9px;box-shadow:0 0 0 3px var(--coral)}.gsh button:active{translate:0 -4px}
+.gfly{position:absolute;left:0;top:0;z-index:9;pointer-events:none;object-fit:cover;object-position:top;border-radius:10px;transform-origin:0 0;max-width:none}
+@media (hover:hover){.gsh button:not([aria-pressed=true]):hover{translate:0 -6px;box-shadow:0 0 0 3px var(--limeline)}}
+@media (min-width:900px){.gd{grid-template-columns:1.1fr 1fr;column-gap:56px;grid-template-rows:auto auto auto 1fr}.gd .mega{font-size:58px}.gph{grid-column:2;grid-row:1/5;width:270px}.gcap{justify-self:start;font-size:26px;margin-top:14px;text-align:left}.gsh{max-width:none;justify-self:stretch}.gsh button:nth-child(odd){height:150px}.gsh button:nth-child(even){height:134px}}
+.hreg .ob{aspect-ratio:1/.92}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
@@ -440,6 +453,13 @@ html:not(.js) .tray{display:none}.fly{position:absolute;left:0;top:0;z-index:9;p
     <div class="ptabs" role="group" aria-label="Экраны платформы"><button type="button" data-t="0" data-cap="340+ гайдов от A0 до C1, тема за темой." aria-pressed="true"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kurs"/></svg>Курс</button><button type="button" data-t="1" data-cap="7500+ слов с озвучкой и повторение по интервалам." aria-pressed="false"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kart"/></svg>Карточки</button><button type="button" data-t="2" data-cap="Подкасты, видео и книги под уровень, уже отобраны." aria-pressed="false"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-audio"/></svg>Аудио</button><button type="button" data-t="3" data-cap="269 разборов и 40 пробников: Goethe, telc, DTZ, ÖSD." aria-pressed="false"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-exam"/></svg>Экзамен</button></div>
     <p class="pcap" id="pcap">340+ гайдов от A0 до C1, тема за темой.</p>
     <div class="stats3"><div><b data-n="340">340+</b><span>гайдов</span></div><div><b data-n="7500">7500+</b><span>слов с озвучкой</span></div><div><b data-n="100">100+</b><span>студентов в клубах</span></div></div></div>
+</div></section>
+
+<section class="sec" id="guides" data-face="wow"><div class="wrap gd" id="gd">
+  <div class="gh1"><h2 class="mega">340+ гайдов. <span class="hl coral">Сними любой</span></h2></div>
+  <div class="gph"><div class="gsc"><video class="on" data-g="0" src="media/woerter-a2.mp4" poster="media/woerter-a2_1.webp" width="540" height="1168" muted playsinline loop preload="none" aria-label="Гайд: Слова A2 с артиклем и примером"></video><img data-g="1" src="media/plural_1.webp" width="540" height="1168" alt="Гайд: Множественное число" loading="lazy"><img data-g="2" src="media/deutscher-brief_1.webp" width="540" height="1168" alt="Гайд: Письмо: кому писать официально" loading="lazy"><video class="" data-g="3" src="media/bahn-durchsagen.mp4" poster="media/bahn-durchsagen_1.webp" width="540" height="1168" muted playsinline loop preload="none" aria-label="Гайд: Объявления на вокзале"></video><video class="" data-g="4" src="media/falsche-freunde.mp4" poster="media/falsche-freunde_1.webp" width="540" height="1168" muted playsinline loop preload="none" aria-label="Гайд: Слова, похожие на русские"></video></div></div>
+  <p class="gcap" id="gcap">Слова A2 с артиклем и примером</p>
+  <div class="gsh" role="group" aria-label="Гайды платформы"><button type="button" data-b="0" data-cap="Слова A2 с артиклем и примером" aria-pressed="true" aria-label="Открыть гайд: Слова A2 с артиклем и примером"><img src="media/woerter-a2_1.webp" width="540" height="1168" alt="" loading="lazy"></button><button type="button" data-b="1" data-cap="Множественное число" aria-pressed="false" aria-label="Открыть гайд: Множественное число"><img src="media/plural_1.webp" width="540" height="1168" alt="" loading="lazy"></button><button type="button" data-b="2" data-cap="Письмо: кому писать официально" aria-pressed="false" aria-label="Открыть гайд: Письмо: кому писать официально"><img src="media/deutscher-brief_1.webp" width="540" height="1168" alt="" loading="lazy"></button><button type="button" data-b="3" data-cap="Объявления на вокзале" aria-pressed="false" aria-label="Открыть гайд: Объявления на вокзале"><img src="media/bahn-durchsagen_1.webp" width="540" height="1168" alt="" loading="lazy"></button><button type="button" data-b="4" data-cap="Слова, похожие на русские" aria-pressed="false" aria-label="Открыть гайд: Слова, похожие на русские"><img src="media/falsche-freunde_1.webp" width="540" height="1168" alt="" loading="lazy"></button></div>
 </div></section>
 
 <section class="sec" id="revs" data-face="blush"><div class="wrap">
@@ -570,6 +590,27 @@ document.addEventListener('DOMContentLoaded', function(){
   var seen = false; new IntersectionObserver(function(es){ seen = es[0].isIntersecting; }, {threshold:.5}).observe($('#pad'));
   if(!reduce) setInterval(function(){ if(seen && !hold && !D.hidden) screen((pt + 1)%4); }, 2800);
 
+  /* guides: take one off the shelf, it opens in the phone */
+  var gi = 0, gSeen = false, gHold = false, gT = 0, gb = $$('[data-b]'), gs = $$('[data-g]'), gd = $('#gd');
+  function gPlay(){ gs.forEach(function(v, k){ if(v.tagName !== 'VIDEO') return; if(k === gi && gSeen && !reduce && !D.hidden){ v.muted = true; var r = v.play(); if(r) r.catch(function(){}); } else v.pause(); }); }
+  function gShow(i){ gs.forEach(function(v, k){ v.classList.toggle('on', k === i); }); if(gs[i].tagName === 'VIDEO' && gs[i].readyState) gs[i].currentTime = 0; gPlay(); }
+  function guide(i){
+    if(i === gi) return; gi = i; gT = 0;
+    gb.forEach(function(b, k){ b.setAttribute('aria-pressed', k === i); }); $('#gcap').textContent = gb[i].dataset.cap;
+    if(!A){ gShow(i); return; }
+    $$('.gfly').forEach(function(f){ G.killTweensOf(f); gd.removeChild(f); });
+    var im = $('img', gb[i]), a = im.getBoundingClientRect(), z = $('.gsc').getBoundingClientRect(), p = gd.getBoundingClientRect(), f = im.cloneNode();
+    f.className = 'gfly'; f.style.width = z.width + 'px'; f.style.height = z.height + 'px'; gd.appendChild(f);
+    var ex = z.left - p.left, ey = z.top - p.top;
+    G.timeline({onComplete:function(){ if(f.parentNode) gd.removeChild(f); if(gi === i) gShow(i); }}).set(f, {x:a.left - p.left, y:a.top - p.top, scale:a.width/z.width}).to(f, {x:ex, y:ey - 26, scale:1, rotation:-5, duration:.42, ease:'power2.out'}).to(f, {y:ey, rotation:0, duration:.24, ease:'power2.in'});
+    G.fromTo('.gph', {scale:1}, {scale:1.03, duration:.12, yoyo:true, repeat:1, delay:.66}); G.fromTo('#gcap', {y:14, scale:.9}, {y:0, scale:1, duration:.5, ease:'back.out(2)', delay:.2});
+    gb.forEach(function(b, k){ if(k !== i) G.fromTo(b, {rotation:0}, {rotation:(k < i ? 5 : -5)/Math.abs(k - i), duration:.16, yoyo:true, repeat:1, clearProps:'transform'}); });
+  }
+  gb.forEach(function(b, i){ b.onclick = function(){ gHold = true; guide(i); }; });
+  new IntersectionObserver(function(es){ gSeen = es[0].isIntersecting; gPlay(); }, {threshold:.5}).observe($('.gph'));
+  D.addEventListener('visibilitychange', gPlay);
+  if(!reduce) setInterval(function(){ if(gSeen && !gHold && !D.hidden && ++gT >= 6) guide((gi + 1)%5); }, 1000);
+
   /* motion, each block in its own way */
   if(A){
     H.classList.add('anim'); layout();
@@ -612,6 +653,8 @@ document.addEventListener('DOMContentLoaded', function(){
 
     G.fromTo('#pad', {rotation:-7, y:50}, {rotation:0, y:0, ease:'none', scrollTrigger:{trigger:'#pad', start:'top bottom', end:'top 25%', scrub:.5}});
     $$('[data-n]').forEach(function(b){ var o = {v:0}, n = +b.dataset.n; ScrollTrigger.create({trigger:b, start:'top 94%', once:true, onEnter:function(){ G.to(o, {v:n, duration:1.3, ease:'power2.out', onUpdate:function(){ b.textContent = Math.round(o.v) + '+'; }}); }}); });
+    G.from('.gsh button', {y:-120, rotation:function(i){ return i*18 - 36; }, duration:.8, ease:'bounce.out', stagger:.1, clearProps:'transform', scrollTrigger:{trigger:'.gsh', start:'top bottom', once:true}});
+    G.from('.gph', {rotation:10, scale:.8, duration:.9, ease:'back.out(1.6)', scrollTrigger:{trigger:'.gph', start:'top 85%', once:true}});
     G.from('.rvw', {x:function(i){ return i ? 170 : -170; }, rotation:function(i){ return i ? 14 : -14; }, duration:.9, ease:'back.out(1.4)', stagger:.18, scrollTrigger:{trigger:'.revs', start:'top 80%', once:true}});
     var pb = {v:40}; G.set('#ps', {'--x':0});
     G.timeline({scrollTrigger:{trigger:'.prices', start:'top 82%', once:true}}).from('.pr', {rotationX:-55, y:50, transformOrigin:'50% 100%', duration:.8, ease:'back.out(1.6)', stagger:.12}, 0)
