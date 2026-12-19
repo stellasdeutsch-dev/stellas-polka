@@ -1,15 +1,15 @@
 <!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Одна полка для немецкого · Stellas</title>
-<meta name="description" content="Пять мест для немецкого и что на них поставить: список для A1–A2 и B1–B2, правила полки и план на первую неделю.">
-<meta property="og:title" content="Одна полка для немецкого"><meta property="og:description" content="Пять мест для немецкого и что на них поставить: список для A1–A2 и B1–B2, правила полки и план на первую неделю.">
+<meta name="description" content="Пять мест для немецкого и что на них поставить: список для A1–B2, правила полки и первая неделя в PDF.">
+<meta property="og:title" content="Одна полка для немецкого"><meta property="og:description" content="Пять мест для немецкого и что на них поставить: список для A1–B2, правила полки и первая неделя в PDF.">
 <meta name="theme-color" content="#FAFAF7"><link rel="icon" href="media/logo.webp">
 <link rel="preload" href="assets/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:'Bagel Fat One';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/bagelfatone-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:'Onest';font-style:normal;font-weight:300 900;font-display:swap;src:url(assets/fonts/onest-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
 @font-face{font-family:'Onest';font-style:normal;font-weight:300 900;font-display:swap;src:url(assets/fonts/onest-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 </style>
-<script defer src="assets/gsap-bundle.min.js"></script>
+<script defer src="assets/gsap-bundle-splittext.min.js"></script>
 <style>
 :root{
   color-scheme: light;
@@ -240,28 +240,6 @@ a{text-decoration:none}
 .pctl{display:flex;align-items:center;justify-content:center;gap:22px}.pctl .ic{width:22px;height:22px}
 .pctl span{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:var(--coral);color:#fff}.pctl span .ic{fill:#fff;margin-left:3px}
 .duse{font-size:14px;line-height:1.35;margin:0;color:var(--ink2)}
-/* story: one phone at a time, three on wide screens */
-.story3{display:grid;justify-items:center;gap:18px}
-.story .phone{width:100%;max-width:300px;display:none}.story .phone.cur{display:block}
-.chat{justify-content:flex-start}.dots{margin-top:18px}
-@media (min-width:760px){.story3{grid-template-columns:repeat(3,1fr)}.story .phone{display:block}.story .dots,.story button.cbtn{display:none}.story .scr>.homebar{margin-top:auto}.story .cbtn+.homebar{margin-top:0}.story button.cbtn+.homebar{margin-top:auto}}
-/* list */
-.total{display:flex;align-items:center;gap:12px;font-weight:700;margin-bottom:18px}.total .tom{width:42px}
-.total .prg{flex:1;height:10px;border-radius:10px;background:#E7E7E1;overflow:hidden}.total .prg b{display:block;height:100%;width:100%;border-radius:10px;background:var(--coral);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s}
-.pcs{display:grid;gap:14px}
-@media (min-width:760px){.pcs{grid-template-columns:1fr 1fr}}@media (min-width:1100px){.pcs{grid-template-columns:repeat(3,1fr)}}
-.pc{background:#fff;border-radius:24px;padding:16px;box-shadow:0 0 0 1px #EEEEE8;display:flex;flex-direction:column;gap:12px;scroll-margin-top:76px}
-.pch{display:flex;gap:12px;align-items:flex-start}.pct{flex:1;min-width:0}
-.pc .cov{width:84px;height:84px}.pc .nocov .tom{width:60px}
-.pc h3{margin:8px 0 0;font-size:20px;line-height:1.12;letter-spacing:-.025em;hyphens:manual}
-.by{font-size:13px;color:#6F6F69;margin:3px 0 0;line-height:1.3}.use{margin:0;font-size:16px;color:var(--ink2)}
-.tags{display:flex;gap:6px;flex-wrap:wrap}.deed{display:inline-flex;align-items:center;gap:5px;height:28px;padding:0 10px;border-radius:99px;background:var(--limep);font-size:13px;font-weight:600;white-space:nowrap}
-.cks{display:grid;gap:4px;margin-top:auto}
-.ck{position:relative;display:flex;gap:12px;align-items:center;min-height:48px;padding:8px 10px;border-radius:14px;background:#F6F6F2;font-size:15px;line-height:1.3;cursor:pointer;transition:background .2s}
-.ck input{position:absolute;opacity:0;width:24px;height:24px;margin:0;cursor:pointer}
-.bx{display:grid;place-items:center;width:24px;height:24px;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1.8px #A9A9A1;color:#fff;flex:none;transition:background .2s,box-shadow .2s}.bx .ic{width:15px;height:15px;stroke-width:3;opacity:0}
-.ck input:checked+.bx{background:var(--coral);box-shadow:none}.ck input:checked+.bx .ic{opacity:1}.ck input:focus-visible+.bx{outline:3px solid var(--indigo);outline-offset:2px}
-.ck:has(input:checked){background:var(--olive)}
 /* platform */
 .mok{display:flex;justify-content:center}.mok img{width:min(74%,320px);height:auto}
 .stats3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 22px}.stats3 div{background:#fff;border-radius:18px;padding:14px 12px;box-shadow:0 0 0 1px #EEEEE8}.stats3 b{display:block;font-size:clamp(22px,6vw,32px);font-weight:900;letter-spacing:-.04em;line-height:1.1}.stats3 span{font-size:13px;color:#6F6F69;line-height:1.3;display:block;margin-top:4px}
@@ -324,33 +302,6 @@ dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1200px);max-
 .lvr img{width:44px;height:44px;border-radius:10px;margin-left:auto;flex:none}
 @media (min-width:760px){.places{grid-template-columns:1fr 1fr}.pl1{display:flex;flex-direction:column}.pl1 .ck{margin-top:auto}}
 @media (min-width:1000px){.shelfgrid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:30px;align-items:start}.shelfgrid>.board{position:sticky;top:82px}}
-/* rules */
-.rules{display:grid;gap:12px;margin-bottom:26px;padding:0;list-style:none}.rules li{display:flex;gap:14px;align-items:center;background:#fff;border-radius:22px;padding:16px;box-shadow:0 0 0 1px #EEEEE8;font-size:18px;line-height:1.35;font-weight:600}
-.rules .rn{display:grid;place-items:center;width:58px;height:58px;border-radius:18px;background:var(--limep);font-size:26px;font-weight:900;line-height:1;flex:none}.rules li:nth-child(2) .rn{background:var(--lav)}.rules li:nth-child(3) .rn{background:var(--coral);color:#fff}
-@media (min-width:760px){.rules{grid-template-columns:repeat(3,1fr)}.rules li{flex-direction:column;align-items:flex-start}}
-.dust{display:grid;gap:18px;align-items:center}.dust h3{margin:0 0 8px;font-size:24px;line-height:1.2;letter-spacing:-.025em}
-.dsh{position:relative;width:min(100%,300px);margin:0 auto;padding:16px 20px 12px;display:flex;justify-content:center}.dsh::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12px;border-radius:6px;background:#8A6B4F}
-.dsh svg{width:130px;height:auto;overflow:visible;transform-origin:88% 100%;transition:transform .45s cubic-bezier(.3,1.4,.5,1),opacity .35s}
-.dsay{font-size:20px;font-weight:800;letter-spacing:-.02em;line-height:1.25;min-height:2.5em;margin:6px 0 0}
-input[type=range]{height:44px;cursor:pointer}
-@media (min-width:760px){.dust{grid-template-columns:1fr 1.5fr;gap:34px}}
-/* week */
-.wk{display:grid;gap:10px}.wk .ck{background:#fff;box-shadow:0 0 0 1px #EEEEE8;border-radius:20px;padding:14px;font-size:17px;min-height:72px}
-.wd1{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--limep);font-weight:900;font-size:17px;flex:none}.wk .bx{margin-left:auto}
-@media (min-width:600px){.wk{grid-template-columns:1fr 1fr}}
-@media (min-width:1000px){.wk{grid-template-columns:repeat(4,1fr)}.wk .ck{flex-wrap:wrap;align-content:space-between;min-height:150px}.wk .ck .tx{order:3;width:100%;font-weight:600}}
-.wkt{display:flex;align-items:center;gap:12px;border-radius:20px;padding:14px;background:var(--olive);font-weight:700;line-height:1.3}.wkt .tom{width:52px}
-/* word route */
-.route{list-style:none;margin:18px 0;padding:0;display:grid;gap:8px}.route li{display:flex;align-items:center;gap:12px;background:#fff;border-radius:16px;padding:8px 14px 8px 8px;font-size:16px;line-height:1.3;min-height:64px}.route .pi{width:46px;flex:none}.route img{width:46px;height:46px;border-radius:50%}
-#route .seg{display:grid;grid-template-columns:1fr 1fr}.word{display:flex;align-items:center;gap:12px;margin-bottom:16px}.word b{font-size:26px;letter-spacing:-.03em;line-height:1.1}.word small{display:block;font-size:15px;color:#6F6F69}.word .say{margin-left:auto;width:44px;height:44px}
-.rsum{display:flex;align-items:center;gap:14px;border-radius:18px;padding:12px 16px;background:#141414;color:#fff;font-weight:700;line-height:1.3}.rsum b{font-size:40px;line-height:1.15;font-weight:900;color:var(--lime);letter-spacing:-.04em}
-@media (min-width:600px){#route .route{min-height:352px;align-content:start}}
-/* comparison */
-.cmp{display:grid;gap:14px}.cr{background:#fff;border-radius:24px;padding:14px;box-shadow:0 0 0 1px #EEEEE8;display:grid;gap:8px;transition:box-shadow .25s}
-.cr h3{display:flex;align-items:center;gap:12px;margin:0 0 4px;font-size:21px;letter-spacing:-.025em}.cr h3 .pi,.cr h3 .tom{width:50px;flex:none}
-.cc{border-radius:16px;padding:12px 14px;background:#F6F6F2;font-size:16px;line-height:1.35}.cc .who{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;margin-bottom:4px;font-size:15px;color:#6F6F69}.cc.win{background:var(--mint2)}.cc.win .who{color:var(--ink)}.cc .who .ic{color:var(--coral);stroke-width:3.2}
-.verd{display:flex;gap:16px;align-items:center;margin-top:20px;padding:20px 18px;border-radius:var(--r);background:var(--olive)}.verd .tom{width:72px}.verd p{margin:0;font-size:19px;font-weight:700;line-height:1.35}
-@media (min-width:760px){.cr{grid-template-columns:190px 1fr 1fr;align-items:stretch;gap:12px}.cr h3{margin:0}}
 /* for whom */
 .who2{display:grid;gap:14px}@media (min-width:760px){.who2{grid-template-columns:1fr 1fr}}
 .wc{border-radius:var(--r);padding:22px 18px;background:#fff;box-shadow:0 0 0 1px #E6E6E0;display:flex;flex-direction:column}.wc.b{background:var(--olive);box-shadow:0 0 0 2px #141414}.wc h3{margin:0 0 14px;font-size:24px;line-height:1.15;letter-spacing:-.025em}.wc ul{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:10px;font-size:17px;line-height:1.35}.wc li{display:flex;gap:10px}.wc li .ic{margin-top:2px;color:var(--coral);stroke-width:3}.wc .btn{margin-top:auto}
@@ -365,6 +316,60 @@ input[type=range]{height:44px;cursor:pointer}
 .hdone{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:10px 12px;font-size:14px;font-weight:700;line-height:1.25}.hdone .ic{width:22px;height:22px;color:var(--coral);stroke-width:3}.hreg>b small{font-size:13px;font-weight:500;color:#6F6F69;margin-left:6px}
 @media (min-width:760px){.places .pl1:last-child{grid-column:1/-1}}
 @media (min-width:900px){.two .mega{font-size:min(5vw,58px)}.two .hl{white-space:nowrap}}
+.tom .tl{fill:var(--coral)}
+/* shorter page */
+section.sec{padding:52px 0 26px}.hero{padding:16px 0 10px}.lede{font-size:18px;margin-bottom:18px}.mega{margin-bottom:14px}.hmeta{gap:12px;margin-top:18px}.hmeta h1{font-size:clamp(31px,8.4vw,64px);line-height:1.04}
+.btn{transition:scale .18s cubic-bezier(.3,1.6,.5,1),background .2s,color .2s}.btn:active{scale:.93}.btn .ic{width:20px;height:20px}
+.tom{cursor:pointer}
+/* hero pile */
+.bm{position:absolute;bottom:-4px;width:clamp(24px,7.4vw,50px);height:auto}
+.hcard .stk{z-index:5}.hphone{margin-bottom:-52%;width:min(58%,290px)}
+/* shelf play */
+.play1{max-width:720px;margin:0 auto;padding:14px 14px 16px}.play1 .shtop{margin-bottom:12px}
+.ob{aspect-ratio:1/.92}.ob svg{height:100%}
+.obn b{min-height:2.3em;display:flex;justify-content:center;align-items:flex-start}
+.covr{position:absolute;right:-2%;top:-10%;width:44%;height:auto;border-radius:9px;rotate:8deg;scale:0;transition:scale .4s cubic-bezier(.3,1.7,.5,1)}.ob[aria-pressed=true] .covr.on{scale:1}
+.tray{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;background:rgba(255,255,255,.7);border-radius:18px;padding:8px;margin:2px 0 12px}.tray button{border-radius:12px;transition:background .2s,scale .2s,opacity .2s;min-height:52px;touch-action:manipulation}.tray button:active{scale:.85}.tray svg{width:100%;max-width:74px;margin:auto}.tray button.gone{opacity:0;pointer-events:none}
+html:not(.js) .tray{display:none}.fly{position:absolute;left:0;top:0;z-index:9;pointer-events:none}
+@media (min-width:760px){.play1{padding:22px 26px 24px}.ob{aspect-ratio:1/.62}.play1 .tom{width:56%}.play1 .reg{gap:10px}}
+/* courier scene, driven by scroll */
+#carry{padding:0}.stick{padding:34px 0 20px}
+.cs{display:grid;gap:12px;justify-items:center}.cs .mega{justify-self:start;margin-bottom:0}.cs .lede{justify-self:start;margin:0}
+#csv{width:min(100%,400px);height:auto;max-height:52svh;overflow:visible}
+.rsum{width:100%;max-width:440px;min-height:72px}.rsum b{min-width:1ch;text-align:center}
+.anim #carry{height:calc(100svh + 760px)}.anim .stick{position:sticky;top:58px;height:calc(100svh - 58px);display:flex;align-items:center;padding:8px 0}.anim .stick>.wrap{width:100%}
+#tab{opacity:0}
+@media (min-width:900px){.cs{grid-template-columns:1fr 1.1fr;column-gap:50px;align-items:center}.cs>div{justify-self:stretch}.cs #csv{grid-column:2;grid-row:1/3;max-height:74vh;width:100%}.cs .rsum{align-self:start}.cs>div:first-child{align-self:end}}
+/* two shelves */
+.vs2{display:grid;grid-template-columns:1fr 2fr;gap:10px}.side{border-radius:24px;padding:14px 10px 12px;background:var(--sky);display:flex;flex-direction:column}.side.b{background:var(--olive)}.side h3{margin:0 4px 10px;font-size:18px;line-height:1.15;letter-spacing:-.02em;min-height:2.3em}
+.side .shlf{grid-template-columns:1fr;padding:0 6px 10px;margin-bottom:8px}.side.b .shlf{grid-template-columns:1fr 1fr;gap:14px}.side .shlf::after{height:10px}.side .shlf svg{width:100%;max-width:120px;margin:auto;height:auto;overflow:visible}
+.side .nmz{display:grid;grid-template-columns:1fr;text-align:center;font-size:14px;font-weight:600;margin-bottom:10px}.side.b .nmz{grid-template-columns:1fr 1fr}
+@media (min-width:760px){.side{padding:22px}.side h3{font-size:26px;min-height:0}.side.b .shlf,.side.b .nmz{grid-template-columns:repeat(4,1fr)}.side.b .nmz,.side.b .shlf{gap:14px}.vs2{gap:18px}.side:not(.b) .shlf,.side:not(.b) .nmz{grid-template-columns:1fr 1fr}}
+/* tablet with changing screens */
+.pad{position:relative;width:min(74%,400px);margin:0 auto}.pad>img{width:100%;height:auto}.pscr{position:absolute;left:13.9%;top:14.6%;width:72.2%;height:75.3%;overflow:hidden;border-radius:0 0 4% 4%}.pscr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left top;opacity:0}.pscr img.on{opacity:1}
+.ptabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:0 0 10px}.ptabs button{display:grid;justify-items:center;gap:4px;padding:8px 2px;border-radius:16px;background:#fff;box-shadow:0 0 0 1px #E6E6E0;font-size:13px;font-weight:700;transition:background .2s,box-shadow .2s,scale .2s}.ptabs button:active{scale:.92}.ptabs svg{width:38px;height:38px}.ptabs button[aria-pressed=true]{background:var(--limep);box-shadow:0 0 0 2px #141414}
+.pcap{font-size:18px;font-weight:700;line-height:1.3;min-height:2.6em;margin:0 0 12px}.stats3{margin-bottom:0}.stats3 div{padding:12px 10px}
+@media (max-width:899px){#platform .two{gap:16px}#platform .two>:first-child{order:0}}
+/* reviews */
+.revs{gap:0}.revs .rvw:nth-child(1){rotate:-1.5deg;position:relative;z-index:1}.revs .rvw:nth-child(2){width:78%;margin:-8px 0 0 auto;rotate:1.5deg}
+@media (min-width:760px){.revs{gap:26px}.revs .rvw:nth-child(2){width:86%;margin:0}}
+/* prices */
+.prices{grid-template-columns:1fr 1fr;gap:12px;perspective:900px}.pr{padding:16px 14px 14px}.pr.best{grid-column:1/-1;order:-1}.pr ul{margin:6px 0 14px;font-size:15px;gap:5px}.am{font-size:38px}.am s{position:relative;text-decoration:none}.am s::after{content:"";position:absolute;left:-4px;right:-4px;top:54%;height:3px;border-radius:3px;background:var(--coral);transform:scaleX(var(--x,1)) rotate(-8deg);transform-origin:0 50%}
+@media (min-width:760px){.prices{grid-template-columns:1fr 1.3fr 1fr}.pr.best{grid-column:auto;order:0}.pr{padding:22px 20px 20px}}
+.faq{margin-top:20px}.faq summary{font-size:17px;padding:14px 16px}
+.outro{padding:34px 0 10px}.ty{padding:22px 18px 18px}.ty p.dan{margin-bottom:16px}.ty .big{margin:22px 0 0;font-size:clamp(60px,18vw,170px)}.foot2{padding:16px 0}
+@media (min-width:900px){section.sec{padding:80px 0 40px}#carry{padding:0}}
+@media (hover:hover){.tray button:hover,.ptabs button:hover{background:var(--limep)}}
+@media (max-width:350px){.side h3{font-size:16px}.side .nmz{font-size:12px}.prices{grid-template-columns:1fr}.ptabs button{font-size:11px}}
+.rsum{display:flex;align-items:center;gap:16px;border-radius:18px;padding:10px 18px;background:#141414;color:#fff;font-weight:700;font-size:18px;line-height:1.25}.rsum b{font-size:40px;line-height:1.15;font-weight:900;color:var(--lime);letter-spacing:-.04em}
+.hphone{animation:rise .6s both cubic-bezier(.2,1.2,.4,1)}@keyframes rise{from{transform:translateY(12%)}to{transform:none}}.wordmark span{animation-duration:.6s;animation-delay:calc(var(--i)*45ms)}.hreg .ob .it{animation-delay:calc(var(--i)*.12s + .25s)}
+.mega{margin-bottom:20px}.cs .mega{margin-bottom:16px}.ty .big{line-height:1.12}
+.tray p{display:none;grid-column:1/-1;margin:0;min-height:52px;place-items:center;text-align:center;font-weight:700;line-height:1.25}.tray.done button{display:none}.tray.done p{display:grid}
+@media (min-width:600px){.hphone{margin-bottom:-215px}}
+@media (min-width:760px){.side.b .shlf,.side.b .nmz{grid-template-columns:1fr 1fr}.side:not(.b) .shlf,.side:not(.b) .nmz{grid-template-columns:1fr}.side .shlf svg{max-width:130px}.side .nmz{font-size:17px}.tray p{min-height:74px;font-size:19px}}
+@media (min-width:900px){.hphone{margin-bottom:-240px}.cs .mega{font-size:min(4.4vw,56px)}.cs .hl{white-space:nowrap}}
+.ob .it{height:100%}.hcard .stk.s1{top:auto;bottom:4%;left:2%;rotate:-10deg}@media (min-width:600px){.hcard .stk.s1{bottom:44%;left:5%}}
+@media (max-width:599px){.hcard .stk.s1{bottom:1.5%;font-size:13px;padding:5px 9px;rotate:-6deg}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
@@ -389,112 +394,68 @@ input[type=range]{height:44px;cursor:pointer}
 <symbol id="o-audio" viewBox="0 0 100 100"><path d="M18 66V52a32 32 0 0 1 64 0v14" fill="none" stroke="#141414" stroke-width="8" stroke-linecap="round"/><rect x="8" y="58" width="24" height="42" rx="11" fill="#FF6B5B"/><rect x="68" y="58" width="24" height="42" rx="11" fill="#FF6B5B"/><rect x="26" y="62" width="8" height="34" rx="4" fill="#141414"/><rect x="66" y="62" width="8" height="34" rx="4" fill="#141414"/></symbol>
 <symbol id="o-slov" viewBox="0 0 100 100"><rect x="20" y="8" width="60" height="92" rx="6" fill="#B9C86E"/><rect x="20" y="8" width="13" height="92" rx="5" fill="#838E83"/><rect x="42" y="24" width="30" height="30" rx="6" fill="#fff"/><text x="57" y="46" font-size="20" font-weight="900" text-anchor="middle" fill="#141414" font-family="Onest,sans-serif">Aa</text><path d="M44 68h26M44 78h18" stroke="#fff" stroke-width="4" stroke-linecap="round"/></symbol>
 <symbol id="o-tetr" viewBox="0 0 100 100"><rect x="16" y="20" width="58" height="80" rx="7" fill="#FDE8A2" stroke="#141414" stroke-width="2.5"/><path d="M32 42h30M32 54h30M32 66h20" stroke="#141414" stroke-width="3.4" stroke-linecap="round"/><path d="M10 34h12M10 50h12M10 66h12M10 82h12" stroke="#5D4855" stroke-width="4" stroke-linecap="round"/><path d="M80 24l9 4-12 50-10 11-1-14z" fill="#FF6B5B" stroke="#141414" stroke-width="2.2" stroke-linejoin="round"/></symbol>
-</svg>
-
+<symbol id="o-exam" viewBox="0 0 100 100"><rect x="16" y="14" width="68" height="62" rx="6" fill="#fff" stroke="#141414" stroke-width="2.5"/><path d="M28 30h44M28 41h44M28 52h24" stroke="#3F3BE0" stroke-width="4" stroke-linecap="round"/><path d="M60 78l-5 22 12-7 12 7-5-22z" fill="#3F3BE0"/><circle cx="67" cy="70" r="15" fill="#FF6B5B"/><path d="M60 70l5 5 9-10" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h5M9 13h6M9 17h4"/></symbol></svg>
 <header class="topbar"><div class="tb-in">
   <a class="brand" href="#top" aria-label="Stellas, наверх"><img src="media/logo.webp" width="32" height="32" alt="">Stellas</a>
-  <nav class="chips" id="chips" aria-label="Разделы"><a class="chip w" href="#story">История</a><a class="chip" href="#shelf">Полка</a><a class="chip w" href="#rules">Правила</a><a class="chip" href="#week">Неделя</a><a class="chip" href="#compare">Сравнение</a><a class="chip w" href="#inside">Платформа</a><a class="chip w" href="#price">Цены</a></nav>
+  <nav class="chips" id="chips" aria-label="Разделы"><a class="chip" href="#shelf">Полка</a><a class="chip w" href="#compare">Сравнение</a><a class="chip" href="#platform">Stellas</a><a class="chip w" href="#revs">Отзывы</a><a class="chip" href="#price">Цены</a></nav>
 </div></header>
 <div class="rail" id="rail" aria-hidden="true"><div class="trk"></div><div class="fill" id="railFill"></div><div id="railTicks"></div><div class="thumb" id="railThumb"><span class="tom" data-face="happy"></span></div></div>
 <main id="top">
 <section class="hero"><div class="wrap">
-  <div class="hcard">
+  <div class="hcard" id="hcard">
     <div class="tri" aria-hidden="true"></div>
     <div class="wordmark" aria-hidden="true" lang="de"><span style="--i:0">R</span><span style="--i:1">e</span><span style="--i:2">g</span><span style="--i:3">a</span><span style="--i:4">l</span></div>
-    <svg class="doodle d1" viewBox="0 0 60 50" aria-hidden="true"><path d="M6 14c10-8 26-8 34 2M4 34c12-8 30-6 40 4"/></svg>
-    <svg class="doodle d2" viewBox="0 0 90 50" aria-hidden="true"><path d="M4 44c18-6 36-20 48-38M30 46c14-8 30-16 52-18"/></svg>
-    <svg class="doodle d3" viewBox="0 0 60 60" aria-hidden="true"><path d="M6 56C14 34 26 20 40 22c12 2 12 18 0 18-10 0-8-16 6-22"/></svg>
-    <span class="stk s1">5 мест</span><span class="stk s2">A1 → B2</span>
+    <svg class="bm" style="left:5.4%;bottom:-3.5%;rotate:-63deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#FF6B5B" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:73.7%;bottom:-2.4%;rotate:18deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#C6B6F3" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:11.4%;bottom:0.6%;rotate:-21deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#3F3BE0" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:72.9%;bottom:-0.8%;rotate:-58deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#DDF35E" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:3.5%;bottom:1.5%;rotate:-60deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#FDE8A2" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:91.0%;bottom:0.2%;rotate:-18deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#FF6B5B" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:12.5%;bottom:3.4%;rotate:-60deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#C6B6F3" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:85.3%;bottom:2.9%;rotate:-19deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#3F3BE0" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:-0.9%;bottom:6.2%;rotate:-1deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#DDF35E" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:81.6%;bottom:5.2%;rotate:71deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#FDE8A2" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:5.1%;bottom:7.9%;rotate:-29deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#FF6B5B" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:74.4%;bottom:7.2%;rotate:-27deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#C6B6F3" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:6.6%;bottom:9.0%;rotate:-59deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#3F3BE0" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:85.0%;bottom:9.3%;rotate:52deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#DDF35E" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:13.6%;bottom:10.6%;rotate:5deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#FDE8A2" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:82.7%;bottom:12.1%;rotate:17deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#FF6B5B" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:4.7%;bottom:13.6%;rotate:-13deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#C6B6F3" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:91.0%;bottom:12.1%;rotate:12deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#3F3BE0" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:7.8%;bottom:14.0%;rotate:-45deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#DDF35E" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:89.4%;bottom:13.6%;rotate:50deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#FDE8A2" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:-2.1%;bottom:17.9%;rotate:67deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#FF6B5B" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:89.1%;bottom:17.6%;rotate:14deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#C6B6F3" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:2.0%;bottom:18.6%;rotate:-52deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#3F3BE0" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:92.6%;bottom:18.3%;rotate:-60deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#DDF35E" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="bm" style="left:3.4%;bottom:19.7%;rotate:39deg" viewBox="0 0 24 36" aria-hidden="true"><path d="M1.5 1.5h21v32L12 26 1.5 33.5z" fill="#FDE8A2" stroke="#141414" stroke-width="1.6" stroke-linejoin="round"/></svg>
+    <span class="stk s1">25 закладок</span><span class="stk s2">5 мест</span>
     <div class="hphone"><div class="phone"><div class="scr"><div class="sbar"><b>9:41</b><i><svg viewBox="0 0 16 11" aria-hidden="true"><rect y="7" width="3" height="4" rx="1"/><rect x="4.3" y="5" width="3" height="6" rx="1"/><rect x="8.6" y="2.5" width="3" height="8.5" rx="1"/><rect x="12.9" width="3" height="11" rx="1"/></svg></i></div>
-      <div class="hreg" aria-hidden="true"><b>Das Regal<small>полка</small></b><div class="shlf"><span class="ob" style="--i:0"><svg viewBox="0 0 100 100"></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kurs"/></svg></span></span><span class="ob" style="--i:1"><svg viewBox="0 0 100 100"></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kart"/></svg></span></span><span class="ob" style="--i:2"><svg viewBox="0 0 100 100"></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-audio"/></svg></span></span></div><div class="shlf"><span class="ob" style="--i:3"><svg viewBox="0 0 100 100"></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-slov"/></svg></span></span><span class="ob" style="--i:4"><svg viewBox="0 0 100 100"></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-tetr"/></svg></span></span><span class="tom" data-face="sparkle"></span></div><div class="hdone"><svg class="ic" aria-hidden="true"><use href="#i-circle-check"/></svg><span>Полка собрана: 5 из 5</span></div></div>
+      <div class="hreg" aria-hidden="true"><b>Das Regal<small>полка</small></b><div class="shlf"><span class="ob" style="--i:0"><svg viewBox="0 0 100 100"></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kurs"/></svg></span></span><span class="ob" style="--i:1"><svg viewBox="0 0 100 100"></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kart"/></svg></span></span><span class="ob" style="--i:2"><svg viewBox="0 0 100 100"></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-audio"/></svg></span></span></div><div class="shlf"><span class="ob" style="--i:3"><svg viewBox="0 0 100 100"></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-slov"/></svg></span></span><span class="ob" style="--i:4"><svg viewBox="0 0 100 100"></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-tetr"/></svg></span></span><span class="tom" data-face="sparkle"></span></div></div>
     </div></div></div>
   </div>
-  <div class="hmeta"><h1>Одна полка для немецкого</h1><div><p class="lede sm">Пять вещей вместо 25 закладок. Что поставить на каждое место, расписано для A1–A2 и B1–B2.</p><div class="row"><a class="btn coral" href="#shelf">Собрать свою полку <svg class="ic" aria-hidden="true"><use href="#i-arrow-down"/></svg></a><a class="btn ghost" href="#week">Первая неделя</a></div></div></div>
-</div></section>
-
-<section class="sec story" id="story" data-face="sad"><div class="wrap">
-  <h2 class="mega">25 закладок. <span class="hl coral">Открывала две</span></h2>
-  <div class="story3" id="storyRow">
-  <article class="phone cur"><div class="scr"><div class="sbar"><b>21:10</b><i>●●●</i></div><div class="obar"><span class="prg"><b style="width:33%"></b></span><span>1/3</span></div><div class="chat"><p class="msg">Открыла закладки. Папка “для немецкого”.</p><p class="msg">Внутри двадцать пять штук.</p><p class="msg">Из них я открывала две.</p><p class="msg">Остальные двадцать три просто лежали. Занимали место.</p><span class="typing"><i></i><i></i><i></i></span></div><button class="cbtn" type="button" data-next="1">Дальше</button><span class="homebar"></span></div></article>
-  <article class="phone "><div class="scr"><div class="sbar"><b>21:20</b><i>●●●</i></div><div class="obar"><span class="prg"><b style="width:66%"></b></span><span>2/3</span></div><div class="chat"><p class="msg">Вечером села заниматься. Выбираю, с чего начать.</p><p class="msg">Этот курс? Или вон тот канал? Или сначала приложение?</p><p class="msg">Сравнила. Почитала отзывы. Чай остыл.</p><p class="msg">Немецкого за вечер ноль. Зато закладок стало двадцать шесть.</p><span class="typing"><i></i><i></i><i></i></span></div><button class="cbtn" type="button" data-next="2">Дальше</button><span class="homebar"></span></div></article>
-  <article class="phone "><div class="scr"><div class="sbar"><b>21:30</b><i>●●●</i></div><div class="obar"><span class="prg"><b style="width:100%"></b></span><span>3/3</span></div><div class="chat"><p class="msg">Закрыла всё. Оставила пять мест.</p><p class="msg">Курс, карточки, аудио, словарь, тетрадь.</p><p class="msg">Новое ставлю, только если убираю старое.</p><p class="msg me"><span class="tom" data-face="wink"></span><span>Вот эта полка. Ставь на неё своё.</span></p><span class="typing"><i></i><i></i><i></i></span></div><a class="cbtn" href="#shelf">К полке</a><span class="homebar"></span></div></article>
-  </div><div class="dots" id="storyDots"><i class="on"></i><i></i><i></i></div>
+  <div class="hmeta"><h1>Одна полка для немецкого</h1><div><p class="lede sm">Пять вещей вместо 25 закладок. Весь список для A1–B2 в PDF.</p><div class="row"><a class="btn coral" href="polka.pdf" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg> Открыть PDF</a><a class="btn ghost" href="#shelf">Собрать полку</a></div></div></div>
 </div></section>
 
 <section class="sec" id="shelf" data-face="sparkle"><div class="wrap">
   <h2 class="mega">Собери <span class="hl">свою полку</span></h2>
-  <p class="lede">Выбери уровень и отмечай, что уже стоит. Отметки сохранятся в этом браузере.</p>
-  <div class="shelfgrid">
-    <div class="board olive"><div class="shtop"><b id="shN" role="status"></b><div class="seg" role="group" aria-label="Уровень"><button type="button" data-lv="a" aria-pressed="true">A1–A2</button><button type="button" data-lv="b" aria-pressed="false">B1–B2</button></div></div>
-      <div class="reg"><div><div class="shlf"><button type="button" class="ob" data-ob="kurs" aria-pressed="false" aria-label="Курс: поставить или убрать"><svg class="gh" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kurs"/></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kurs"/></svg></span></button><button type="button" class="ob" data-ob="kart" aria-pressed="false" aria-label="Карточки: поставить или убрать"><svg class="gh" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kart"/></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kart"/></svg></span></button><button type="button" class="ob" data-ob="audio" aria-pressed="false" aria-label="Аудио: поставить или убрать"><svg class="gh" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-audio"/></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-audio"/></svg></span></button></div><div class="obn"><span>Курс<b data-nm="kurs"></b></span><span>Карточки<b data-nm="kart"></b></span><span>Аудио<b data-nm="audio"></b></span></div></div>
-      <div><div class="shlf"><button type="button" class="ob" data-ob="slov" aria-pressed="false" aria-label="Словарь: поставить или убрать"><svg class="gh" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-slov"/></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-slov"/></svg></span></button><button type="button" class="ob" data-ob="tetr" aria-pressed="false" aria-label="Тетрадь: поставить или убрать"><svg class="gh" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-tetr"/></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-tetr"/></svg></span></button><span class="tom" id="shTom" data-face="happy"></span></div><div class="obn"><span>Словарь<b data-nm="slov"></b></span><span>Тетрадь<b data-nm="tetr"></b></span><span></span></div></div></div></div>
-    <div class="places"><article class="pl1 rv" id="p-kurs"><div class="plh"><svg class="pi" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kurs"/></svg><h3>Курс<span class="g" lang="de">der Kurs</span></h3><button type="button" class="say" data-say="der Kurs" aria-label="Послушать: der Kurs"><svg class="ic" aria-hidden="true"><use href="#i-volume-2"/></svg></button></div><div class="lvr"><div data-l="a"><span class="lv">A1–A2</span><span>Nicos Weg (DW)</span></div><div data-l="b"><span class="lv">B1–B2</span><span>vhs-Lernportal, курс B1 или B2</span></div></div><label class="ck"><input type="checkbox" data-ck="kurs"><span class="bx"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span>Стоит на полке</span></label></article><article class="pl1 rv" id="p-kart"><div class="plh"><svg class="pi" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kart"/></svg><h3>Карточки<span class="g" lang="de">die Karteikarten</span></h3><button type="button" class="say" data-say="die Karteikarten" aria-label="Послушать: die Karteikarten"><svg class="ic" aria-hidden="true"><use href="#i-volume-2"/></svg></button></div><div class="lvr"><div data-l="a"><span class="lv">A1–A2</span><span>Anki, 10 новых слов в день</span></div><div data-l="b"><span class="lv">B1–B2</span><span>Anki, целые фразы</span></div></div><label class="ck"><input type="checkbox" data-ck="kart"><span class="bx"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span>Стоит на полке</span></label></article><article class="pl1 rv" id="p-audio"><div class="plh"><svg class="pi" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-audio"/></svg><h3>Аудио<span class="g" lang="de">das Audio</span></h3><button type="button" class="say" data-say="das Audio" aria-label="Послушать: das Audio"><svg class="ic" aria-hidden="true"><use href="#i-volume-2"/></svg></button></div><div class="lvr"><div data-l="a"><span class="lv">A1–A2</span><span>Slow German</span><img src="media/slow_german.jpg" width="600" height="600" alt="Обложка подкаста Slow German" loading="lazy"></div><div data-l="b"><span class="lv">B1–B2</span><span>Easy German</span><img src="media/easy_german.jpg" width="600" height="600" alt="Обложка подкаста Easy German" loading="lazy"></div></div><label class="ck"><input type="checkbox" data-ck="audio"><span class="bx"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span>Стоит на полке</span></label></article><article class="pl1 rv" id="p-slov"><div class="plh"><svg class="pi" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-slov"/></svg><h3>Словарь<span class="g" lang="de">das Wörterbuch</span></h3><button type="button" class="say" data-say="das Wörterbuch" aria-label="Послушать: das Wörterbuch"><svg class="ic" aria-hidden="true"><use href="#i-volume-2"/></svg></button></div><div class="lvr"><div data-l="a"><span class="lv">A1–A2</span><span>PONS или Langenscheidt</span></div><div data-l="b"><span class="lv">B1–B2</span><span>Duden, толкования на немецком</span></div></div><label class="ck"><input type="checkbox" data-ck="slov"><span class="bx"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span>Стоит на полке</span></label></article><article class="pl1 rv" id="p-tetr"><div class="plh"><svg class="pi" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-tetr"/></svg><h3>Тетрадь<span class="g" lang="de">das Heft</span></h3><button type="button" class="say" data-say="das Heft" aria-label="Послушать: das Heft"><svg class="ic" aria-hidden="true"><use href="#i-volume-2"/></svg></button></div><div class="lvr"><div data-l="a"><span class="lv">A1–A2</span><span>Фразы о себе</span></div><div data-l="b"><span class="lv">B1–B2</span><span>Дневник ошибок</span></div></div><label class="ck"><input type="checkbox" data-ck="tetr"><span class="bx"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span>Стоит на полке</span></label></article></div>
-  </div>
+  <div class="board olive play1" id="play"><div class="shtop"><b id="shN" role="status">Твой уровень</b><div class="seg" role="group" aria-label="Уровень"><button type="button" data-lv="a" aria-pressed="true">A1–A2</button><button type="button" data-lv="b" aria-pressed="false">B1–B2</button></div></div>
+    <div class="reg"><div><div class="shlf"><button type="button" class="ob" data-ob="kurs" aria-pressed="true" aria-label="Курс: поставить или убрать"><svg class="gh" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kurs"/></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kurs"/></svg></span></button><button type="button" class="ob" data-ob="kart" aria-pressed="true" aria-label="Карточки: поставить или убрать"><svg class="gh" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kart"/></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kart"/></svg></span></button><button type="button" class="ob" data-ob="audio" aria-pressed="true" aria-label="Аудио: поставить или убрать"><svg class="gh" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-audio"/></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-audio"/></svg></span><img class="covr on" data-cv="a" src="media/slow_german.jpg" width="600" height="600" alt=""><img class="covr" data-cv="b" src="media/easy_german.jpg" width="600" height="600" alt=""></button></div><div class="obn"><span>Курс<b data-nm="kurs">Nicos Weg</b></span><span>Карточки<b data-nm="kart">Anki</b></span><span>Аудио<b data-nm="audio">Slow German</b></span></div></div><div><div class="shlf"><button type="button" class="ob" data-ob="slov" aria-pressed="true" aria-label="Словарь: поставить или убрать"><svg class="gh" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-slov"/></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-slov"/></svg></span></button><button type="button" class="ob" data-ob="tetr" aria-pressed="true" aria-label="Тетрадь: поставить или убрать"><svg class="gh" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-tetr"/></svg><span class="it"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-tetr"/></svg></span></button><span class="tom" id="shTom" data-face="happy"></span></div><div class="obn"><span>Словарь<b data-nm="slov">PONS</b></span><span>Тетрадь<b data-nm="tetr">Фразы о себе</b></span></div></div></div>
+    <div class="tray" id="tray" role="group" aria-label="Вещи для полки"><button type="button" data-tr="slov" aria-label="Поставить: Словарь"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-slov"/></svg></button><button type="button" data-tr="kurs" aria-label="Поставить: Курс"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kurs"/></svg></button><button type="button" data-tr="tetr" aria-label="Поставить: Тетрадь"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-tetr"/></svg></button><button type="button" data-tr="audio" aria-label="Поставить: Аудио"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-audio"/></svg></button><button type="button" data-tr="kart" aria-label="Поставить: Карточки"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kart"/></svg></button><p>Теперь правила, чтобы полка не заросла</p></div>
+    <a class="btn full" href="polka.pdf" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg> Правила и первая неделя в PDF</a></div>
 </div></section>
 
-<section class="sec" id="rules" data-face="wink"><div class="wrap">
-  <h2 class="mega">Три правила, чтобы <span class="hl lime">не зарасти</span></h2>
-  <ol class="rules"><li class="rv"><span class="rn" aria-hidden="true">1</span><span>На каждом месте одна вещь.</span></li><li class="rv"><span class="rn" aria-hidden="true">7</span><span>Новое пробуй неделю, потом решай, что убрать.</span></li><li class="rv"><span class="rn" aria-hidden="true">14</span><span>Не открывала две недели: снимай с полки.</span></li></ol>
-  <div class="board cyan rv dust"><div class="dsh"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-slov"/></svg></div><div><h3><label for="days">Когда ты открывала это в последний раз?</label></h3><input type="range" id="days" min="0" max="21" value="5"><p class="dsay" id="dsay" role="status"></p></div></div>
-</div></section>
-
-<section class="sec" id="week" data-face="happy"><div class="wrap">
-  <h2 class="mega">Первая неделя <span class="hl coral">по дням</span></h2>
-  <p class="lede">По одному делу в день. В воскресенье дело тоже одно: отдыхать.</p>
-  <div class="wk" id="wk"><label class="ck rv"><input type="checkbox" data-ck="w0"><span class="wd1">Пн</span><span class="tx">Выбери курс</span><span class="bx"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span></label><label class="ck rv"><input type="checkbox" data-ck="w1"><span class="wd1">Вт</span><span class="tx">Заведи карточки</span><span class="bx"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span></label><label class="ck rv"><input type="checkbox" data-ck="w2"><span class="wd1">Ср</span><span class="tx">Послушай один выпуск</span><span class="bx"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span></label><label class="ck rv"><input type="checkbox" data-ck="w3"><span class="wd1">Чт</span><span class="tx">Найди в словаре 5 слов</span><span class="bx"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span></label><label class="ck rv"><input type="checkbox" data-ck="w4"><span class="wd1">Пт</span><span class="tx">Напиши 5 фраз</span><span class="bx"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span></label><label class="ck rv"><input type="checkbox" data-ck="w5"><span class="wd1">Сб</span><span class="tx">Повтори</span><span class="bx"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span></label><label class="ck rv"><input type="checkbox" data-ck="w6"><span class="wd1">Вс</span><span class="tx">Отдыхай</span><span class="bx"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span></label><div class="wkt"><span class="tom" id="wkTom" data-face="happy"></span><span id="wkT" role="status"></span></div></div>
-</div></section>
-
-<section class="sec" id="carry" data-face="blush"><div class="wrap two">
-  <div><h2 class="mega">Полка стоит. <span class="hl coral">Носишь всё ты</span></h2>
-    <p class="lede">Пять вещей друг о друге не знают. Слово из подкаста само в карточки не прыгнет.</p>
-    <p class="lede sm">Услышала, нашла, переписала, проверила, выписала. Я так и делаю, когда собираю всё сама. Иногда на одно слово уходит столько возни, что до второго уже не доходит.</p>
-    <p class="punch">Посмотри, какой путь проходит одно слово. Потом переключи.</p></div>
-  <div class="board mint rv" id="route"><div class="word"><span><b lang="de">die Umwelt</b><small>окружающая среда</small></span><button type="button" class="say" data-say="die Umwelt" aria-label="Послушать: die Umwelt"><svg class="ic" aria-hidden="true"><use href="#i-volume-2"/></svg></button></div><div class="seg" role="group" aria-label="Как собирать"><button type="button" data-r="s" aria-pressed="true">Собираю сама</button><button type="button" data-r="r" aria-pressed="false">Беру готовое</button></div><ol class="route" id="rl"></ol><div class="rsum" role="status"><b id="rn"></b><span id="rt"></span></div></div>
-</div></section>
+<section class="sec" id="carry" data-face="sad" data-ad><div class="stick"><div class="wrap cs">
+  <div><h2 class="mega">Полка стоит. <span class="hl coral">Носишь всё ты</span></h2><p class="lede">Одно новое слово, и пошла по кругу.</p></div>
+  <svg id="csv" viewBox="0 0 360 410" role="img" aria-label="Помидор несёт слово die Umwelt через пять мест: подкаст, словарь, карточки, курс, тетрадь"><g fill="none" stroke="#B9C86E" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 10" id="road"><path id="sg0" d="M126 74Q190 20 232 108"/><path id="sg1" d="M232 108Q210 190 130 212"/><path id="sg2" d="M130 212Q180 160 228 252"/><path id="sg3" d="M228 252Q220 340 138 354"/></g><g class="so" data-so="audio"><use href="#o-audio" x="10.0" y="32.0" width="92" height="92"/></g><g class="so" data-so="slov"><use href="#o-slov" x="258.0" y="66.0" width="92" height="92"/></g><g class="so" data-so="kart"><use href="#o-kart" x="12.0" y="168.0" width="92" height="92"/></g><g class="so" data-so="kurs"><use href="#o-kurs" x="256.0" y="210.0" width="92" height="92"/></g><g class="so" data-so="tetr"><use href="#o-tetr" x="18.0" y="310.0" width="92" height="92"/></g><g id="tab"><rect x="112" y="120" width="136" height="176" rx="16" fill="#3A2B35"/><rect x="120" y="128" width="120" height="160" rx="9" fill="#fff"/><image href="media/logo.webp" x="152" y="142" width="56" height="56"/><text x="180" y="220" text-anchor="middle" font-size="21" font-weight="900" fill="#141414">Stellas</text><g stroke-linecap="round" stroke-width="7"><path d="M138 242h84" stroke="#E2E9BA"/><path d="M138 257h62" stroke="#C6B6F3"/><path d="M138 272h74" stroke="#FFE9E5"/></g></g><g id="cour" transform="translate(138 354)"><g id="cin"><g id="paper"><rect x="-44" y="-58" width="88" height="27" rx="8" fill="#fff" stroke="#141414" stroke-width="2"/><text x="0" y="-39.500" text-anchor="middle" font-size="14" font-weight="800" fill="#141414" lang="de">die Umwelt</text></g><g id="ctom" transform="translate(-27 -31) scale(.46)"></g></g></g></svg>
+  <div class="rsum"><b id="rn">5</b><span id="rt">мест на одно слово. В Stellas хватает одного</span></div>
+</div></div></section>
 
 <section class="sec" id="compare" data-face="wow"><div class="wrap">
   <h2 class="mega">Собирать самой <span class="hl lav">или взять готовое</span></h2>
-  <p class="lede">Готовое у меня называется Stellas: это платформа для немецкого в Notion. Сравниваю честно, место за местом. Галочка у того, что поставила бы я.</p>
-  <div class="cmp"><article class="cr rv"><h3><svg class="pi" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kurs"/></svg>Курс</h3><div class="cc"><div class="who">Собирать самой</div>Курс находишь сама. Доросла до B1, подбираешь новый.</div><div class="cc win"><div class="who">Взять Stellas<svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></div>340+ гайдов от A0 до C1. После одной темы видно, какая за ней.</div></article><article class="cr rv"><h3><svg class="pi" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kart"/></svg>Карточки</h3><div class="cc"><div class="who">Собирать самой</div>Каждое слово вбиваешь руками: слово, перевод, пример.</div><div class="cc win"><div class="who">Взять Stellas<svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></div>7500+ слов с озвучкой уже внутри. Карточки с повторением по интервалам там же.</div></article><article class="cr rv"><h3><svg class="pi" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-audio"/></svg>Аудио</h3><div class="cc"><div class="who">Собирать самой</div>Один подкаст на уровень. Надоел, снова ищешь.</div><div class="cc win"><div class="who">Взять Stellas<svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></div>Подборки подкастов, видео и книг под уровень лежат на главной странице.</div></article><article class="cr rv"><h3><svg class="pi" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-slov"/></svg>Словарь</h3><div class="cc win"><div class="who">Собирать самой<svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></div>PONS или Duden. Найдут любое слово, даже самое редкое.</div><div class="cc"><div class="who">Взять Stellas</div>Слова по темам с переводом. Настоящий словарь это не заменит.</div></article><article class="cr rv"><h3><svg class="pi" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-tetr"/></svg>Тетрадь</h3><div class="cc win"><div class="who">Собирать самой<svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></div>Твоя, бумажная, с твоими ошибками.</div><div class="cc"><div class="who">Взять Stellas</div>Есть место для заметок. Но фразы о себе за тебя не напишет никто.</div></article><article class="cr rv"><h3><span class="tom" data-face="wow"></span>Экзамен</h3><div class="cc"><div class="who">Собирать самой</div>Отдельного места на полке нет. Формат и пробники ищешь сама.</div><div class="cc win"><div class="who">Взять Stellas<svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></div>269 разборов и 40 пробников: Goethe, telc, DTZ и ÖSD.</div></article></div>
-  <div class="verd rv"><span class="tom" data-face="wink"></span><p>Словарь и тетрадь оставь свои. На остальные места хватит одной платформы.</p></div>
+  <p class="lede">Я бы разложила так.</p>
+  <div class="vs2" id="vs2"><div class="side"><h3>Собери сама</h3><div class="shlf"><span class="vo"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-slov"/></svg></span></div><div class="nmz"><span>Словарь</span></div><div class="shlf"><span class="vo"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-tetr"/></svg></span></div><div class="nmz"><span>Тетрадь</span></div></div><div class="side b"><h3>Возьми готовое</h3><div class="shlf"><span class="vo"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kurs"/></svg></span><span class="vo"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kart"/></svg></span></div><div class="nmz"><span>Курс</span><span>Карточки</span></div><div class="shlf"><span class="vo"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-audio"/></svg></span><span class="vo"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-exam"/></svg></span></div><div class="nmz"><span>Аудио</span><span>Экзамен</span></div></div></div>
 </div></section>
 
 <section class="sec" id="platform" data-face="sparkle"><div class="wrap two">
-  <div class="mok rv"><img src="media/mokap_ipadmini_portrait_nobg.webp" width="1200" height="1651" alt="Раздел “Грамматика” платформы Stellas на планшете" loading="lazy"></div>
-  <div><h2 class="mega">Одна вещь <span class="hl">на трёх местах</span></h2>
-    <p class="lede">Грамматика, слова и подборки лежат в одном меню. Закрыла тему, открыла слова, и ничего не потеряла по дороге.</p>
-    <p class="lede sm">Открывается на телефоне, планшете и компьютере. Работает офлайн, так что полку можно взять с собой в поезд.</p>
-    <div class="stats3"><div><b>340+</b><span>гайдов A0–C1</span></div><div><b>7500+</b><span>слов с озвучкой</span></div><div><b>100+</b><span>студентов в разговорных клубах</span></div></div>
-    <div class="row"><a class="btn coral" href="#price">Сколько стоит <svg class="ic" aria-hidden="true"><use href="#i-arrow-down"/></svg></a></div></div>
-</div></section>
-
-<section class="sec" id="inside" data-face="happy"><div class="wrap">
-  <h2 class="mega">Что внутри <span class="hl lime">вместо закладок</span></h2>
-  <p class="lede">Четыре экрана платформы. Нажми на любой, чтобы рассмотреть.</p>
-  <div class="chs"><article class="ch rv"><button type="button" class="bw" data-full="media/n-a0-home.webp" aria-label="Увеличить экран: Вместо папки с закладками"><img src="media/n-a0-home.webp" width="1400" height="902" alt="Главная страница A0–A2 с подборкой ресурсов в Notion" loading="lazy"></button><div class="cht"><span class="num">1</span><div><h3>Вместо папки с закладками</h3><p>Видео, мультфильмы, книги, подкасты и приложения разложены по карточкам. Открыла главную и выбрала одно.</p></div></div></article><article class="ch rv"><button type="button" class="bw" data-full="media/n-a0-srs.webp" aria-label="Увеличить экран: Вместо коробки с карточками"><img src="media/n-a0-srs.webp" width="1400" height="902" alt="Карточки слов и система интервальных повторений в Notion" loading="lazy"></button><div class="cht"><span class="num">2</span><div><h3>Вместо коробки с карточками</h3><p>Слово, перевод, уровень. Перевод можно скрыть и проверить себя. Карточка сама говорит, что повторить сегодня.</p></div></div></article><article class="ch rv"><button type="button" class="bw" data-full="media/n-a0-lexik.webp" aria-label="Увеличить экран: Вместо списка “слова разные”"><img src="media/n-a0-lexik.webp" width="1000" height="655" alt="Темы лексики A0–A2 в Notion" loading="lazy"></button><div class="cht"><span class="num">3</span><div><h3>Вместо списка “слова разные”</h3><p>Еда, ресторан, больница, гостиница, дом. Заходишь в тему, которая нужна на этой неделе.</p></div></div></article><article class="ch rv"><button type="button" class="bw" data-full="media/n-b1-grammar.webp" aria-label="Увеличить экран: Вместо поиска следующего курса"><img src="media/n-b1-grammar.webp" width="1400" height="916" alt="Список тем по грамматике B1 в Notion" loading="lazy"></button><div class="cht"><span class="num">4</span><div><h3>Вместо поиска следующего курса</h3><p>Plusquamperfekt, Futur I, пассив, lassen. На B1 список тем уже ждёт, ничего заново искать не надо.</p></div></div></article></div>
-</div></section>
-
-<section class="sec" id="who" data-face="wink"><div class="wrap">
-  <h2 class="mega">Тебе <span class="hl coral">какую полку?</span></h2>
-  <div class="who2"><article class="wc rv"><h3>Собирай сама, если</h3><ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>нравится выбирать и пробовать</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>есть время искать материалы под свой уровень</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>курс уже есть, и он тебе подходит</span></li></ul><a class="btn ghost full" href="#shelf">Вернуться к списку</a></article><article class="wc b rv"><h3>Бери готовое, если</h3><ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>выбираешь дольше, чем занимаешься</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>хочешь слова, темы и экзамен в одном месте</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>не хочешь искать всё заново на каждом уровне</span></li></ul><a class="btn coral full" href="#price">Выбрать уровень</a></article></div>
+  <div class="pad" id="pad"><img src="media/mokap_ipadmini_portrait_nobg.webp" width="1200" height="1651" alt="Платформа Stellas в Notion на планшете" loading="lazy"><div class="pscr"><img data-p="1" src="media/s-srs.webp" width="527" height="754" alt="Карточки и интервальные повторения в Notion" loading="lazy"><img data-p="2" src="media/s-home.webp" width="462" height="659" alt="Подборка ресурсов в Notion" loading="lazy"><img data-p="3" src="media/s-exams.webp" width="518" height="741" alt="Раздел экзаменов в Notion" loading="lazy"></div></div>
+  <div><h2 class="mega">Четыре места, <span class="hl">один Stellas</span></h2>
+    <div class="ptabs" role="group" aria-label="Экраны платформы"><button type="button" data-t="0" data-cap="340+ гайдов от A0 до C1, тема за темой." aria-pressed="true"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kurs"/></svg>Курс</button><button type="button" data-t="1" data-cap="7500+ слов с озвучкой и повторение по интервалам." aria-pressed="false"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-kart"/></svg>Карточки</button><button type="button" data-t="2" data-cap="Подкасты, видео и книги под уровень, уже отобраны." aria-pressed="false"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-audio"/></svg>Аудио</button><button type="button" data-t="3" data-cap="269 разборов и 40 пробников: Goethe, telc, DTZ, ÖSD." aria-pressed="false"><svg class="" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-exam"/></svg>Экзамен</button></div>
+    <p class="pcap" id="pcap">340+ гайдов от A0 до C1, тема за темой.</p>
+    <div class="stats3"><div><b data-n="340">340+</b><span>гайдов</span></div><div><b data-n="7500">7500+</b><span>слов с озвучкой</span></div><div><b data-n="100">100+</b><span>студентов в клубах</span></div></div></div>
 </div></section>
 
 <section class="sec" id="revs" data-face="blush"><div class="wrap">
-  <h2 class="mega">Они уже <span class="hl lav">взяли готовое</span></h2>
-  <p class="lede">Сообщения от тех, кто занимается на платформе. Нажми, чтобы увеличить.</p>
-  <div class="revs"><button type="button" class="rvw rv" data-full="media/rv-vse-v-odnom-meste.webp" aria-label="Увеличить отзыв"><img src="media/rv-vse-v-odnom-meste.webp" width="964" height="370" alt="Отзыв: всё необходимое для немецкого собрано в одном месте" loading="lazy"></button><button type="button" class="rvw rv" data-full="media/figma_otzyv_01.webp" aria-label="Увеличить отзыв"><img src="media/figma_otzyv_01.webp" width="900" height="1205" alt="Отзыв: платформа удобна для самостоятельной работы и для новичков" loading="lazy"></button></div>
+  <h2 class="mega">Они уже <span class="hl lime">взяли готовое</span></h2>
+  <div class="revs"><button type="button" class="rvw" data-full="media/rv-vse-v-odnom-meste.webp" aria-label="Увеличить отзыв"><img src="media/rv-vse-v-odnom-meste.webp" width="964" height="370" alt="Отзыв: всё необходимое для немецкого собрано в одном месте" loading="lazy"></button><button type="button" class="rvw" data-full="media/figma_otzyv_01.webp" aria-label="Увеличить отзыв"><img src="media/figma_otzyv_01.webp" width="900" height="1205" alt="Отзыв: платформа удобна для самостоятельной работы и для новичков" loading="lazy"></button></div>
 </div></section>
 
 <section class="sec" id="price" data-face="sparkle"><div class="wrap">
   <h2 class="mega">Купила один раз. <span class="hl coral">Стоит навсегда</span></h2>
-  <p class="lede">Без подписки. Обновления бесплатно.</p>
-  <div class="prices"><article class="pr rv"><h3>A0–A2</h3><div class="am">20 €</div><ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Если полка пока пустая</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Грамматика, темы, слова с озвучкой</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Доступ навсегда</span></li></ul><a class="btn full " href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Взять A0–A2</a></article><article class="pr best rv"><span class="fl2">Выгоднее</span><h3>A0–C1</h3><div class="am">30 € <s>40 €</s></div><ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Обе платформы, от нуля до C1</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>340+ гайдов, 7500+ слов, экзамены</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Бонус: A0–A2 на украинском</span></li></ul><a class="btn full coral" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Взять обе за 30 €</a></article><article class="pr rv"><h3>B1–C1</h3><div class="am">20 €</div><ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Если база уже стоит</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Грамматика, темы, экзамены</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Доступ навсегда</span></li></ul><a class="btn full " href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Взять B1–C1</a></article></div>
-  <div class="faq"><details><summary>Можно обойтись без платформы?<svg class="ic" aria-hidden="true"><use href="#i-chevron-right"/></svg></summary><p>Можно. Полка выше рабочая, список твой целиком. Платформа для тех, кому не хочется самой искать материалы, сверять их с уровнем и переносить слова туда и обратно.</p></details><details><summary>У меня уже есть курс. Куда ставить Stellas?<svg class="ic" aria-hidden="true"><use href="#i-chevron-right"/></svg></summary><p>По правилу полки: новое пробуй неделю, потом решай, что убрать. Может, уйдёт курс. Может, папка с закладками.</p></details><details><summary>A0–A2 или B1–C1?<svg class="ic" aria-hidden="true"><use href="#i-chevron-right"/></svg></summary><p>Начинаешь или путаешься в базовых темах: A0–A2. База есть: B1–C1. Не уверена: обе вместе стоят 30 € вместо 40 €.</p></details><details><summary>Нужно уметь работать в Notion?<svg class="ic" aria-hidden="true"><use href="#i-chevron-right"/></svg></summary><p>Нет. Это приложение, похожее на заметки: открываешь страницу и читаешь. Работает и офлайн.</p></details><details><summary>Это подписка?<svg class="ic" aria-hidden="true"><use href="#i-chevron-right"/></svg></summary><p>Нет. Один платёж, доступ навсегда, обновления бесплатно.</p></details></div>
+  <div class="prices"><article class="pr"><h3>A0–A2</h3><div class="am">20 €</div><ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Если полка пустая</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Навсегда</span></li></ul><a class="btn full " href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Взять</a></article><article class="pr best"><span class="fl2">Выгоднее</span><h3>A0–C1</h3><div class="am"><span id="pb">30</span> € <s id="ps">40 €</s></div><ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Обе платформы и экзамены</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Бонус: A0–A2 на украинском</span></li></ul><a class="btn full coral" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Взять обе за 30 €</a></article><article class="pr"><h3>B1–C1</h3><div class="am">20 €</div><ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Если база есть</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Навсегда</span></li></ul><a class="btn full " href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Взять</a></article></div>
+  <div class="faq"><details><summary>Можно обойтись без платформы?<svg class="ic" aria-hidden="true"><use href="#i-chevron-right"/></svg></summary><p>Можно. Полка в PDF рабочая. Платформа для тех, кому не хочется искать и переносить всё самой.</p></details><details><summary>A0–A2 или B1–C1?<svg class="ic" aria-hidden="true"><use href="#i-chevron-right"/></svg></summary><p>Начинаешь: A0–A2. База есть: B1–C1. Не уверена: обе вместе 30 € вместо 40 €.</p></details><details><summary>Это подписка?<svg class="ic" aria-hidden="true"><use href="#i-chevron-right"/></svg></summary><p>Нет. Один платёж, доступ навсегда, обновления бесплатно. Открывается в Notion, работает офлайн.</p></details></div>
 </div></section>
 
 <section class="outro"><div class="wrap">
-  <div class="ty rv"><p class="dan">Сегодня вечером открой свою папку с закладками. Оставь пять вещей, остальное закрой. А если выбирать надоело, ставь готовое и садись за немецкий.</p><div class="row"><a class="btn coral" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Взять готовое <svg class="ic" aria-hidden="true"><use href="#i-external-link"/></svg></a><a class="btn ghost" href="https://t.me/stellasdeutsch" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg> Задать вопрос</a></div><div class="big" lang="de">Fertig</div></div>
-  <div class="board cyan rv" style="margin-top:14px;padding:0" aria-hidden="true"><div class="emos"><span class="tom sh" data-face="sad"></span><span class="tom sh" data-face="happy"></span><span class="tom sh" data-face="wow"></span><span class="tom sh" data-face="blush"></span><span class="tom sh" data-face="sparkle"></span></div></div>
+  <div class="ty"><p class="dan">Закрой 25 закладок. Оставь одну полку.</p><div class="row"><a class="btn coral" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Взять готовое <svg class="ic" aria-hidden="true"><use href="#i-external-link"/></svg></a><a class="btn ghost" href="polka.pdf" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg> Открыть PDF</a></div><div class="big" lang="de">Fertig</div></div>
+  <div class="board cyan" style="margin-top:12px;padding:0" aria-hidden="true"><div class="emos" id="emos"><span class="tom sh" data-face="sad"></span><span class="tom sh" data-face="happy"></span><span class="tom sh" data-face="wow"></span><span class="tom sh" data-face="blush"></span><span class="tom sh" data-face="sparkle"></span></div></div>
   <footer class="foot2"><a class="brand" href="#top"><img src="media/logo.webp" width="32" height="32" alt="">Stellas</a><a class="tl1" href="https://t.me/stellasdeutsch" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg> Telegram: @stellasdeutsch</a></footer>
 </div></section>
 </main>
@@ -505,16 +466,11 @@ document.addEventListener('DOMContentLoaded', function(){
   H.classList.add('js');
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var G = window.gsap && window.ScrollTrigger ? window.gsap : null;
-  if(G){ G.registerPlugin(ScrollTrigger); H.classList.add('gs'); ScrollTrigger.config({ignoreMobileResize:true}); }
+  if(G){ G.registerPlugin(ScrollTrigger, MotionPathPlugin, SplitText); H.classList.add('gs'); ScrollTrigger.config({ignoreMobileResize:true}); }
   var A = G && !reduce;
   function $(s,r){ return (r||D).querySelector(s); }
   function $$(s,r){ return Array.prototype.slice.call((r||D).querySelectorAll(s)); }
   function icon(n){ return '<svg class="ic" aria-hidden="true"><use href="#i-'+n+'"/></svg>'; }
-
-  /* saved marks */
-  var KEY = 'stellas-polka', S = {c:{}, lv:'a'};
-  try{ var o = JSON.parse(localStorage.getItem(KEY) || 'null'); if(o && o.c) S = o; }catch(e){}
-  function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
 
   /* mascot */
   var FACE = {
@@ -528,18 +484,6 @@ document.addEventListener('DOMContentLoaded', function(){
   function paint(el){ el.innerHTML = '<svg viewBox="0 0 120 120" aria-hidden="true"><ellipse class="tl" cx="84" cy="22" rx="9" ry="16" transform="rotate(18 84 22)"/><ellipse class="tl" cx="99" cy="35" rx="8" ry="14" transform="rotate(64 99 35)"/><circle class="tb" cx="58" cy="66" r="46"/><g class="face">'+FACE[el.dataset.face]+'</g></svg>'; }
   function setFace(el, f){ if(el.dataset.face === f) return; el.dataset.face = f; paint(el); }
   $$('.tom[data-face]').forEach(paint);
-
-  /* speech */
-  var tts = 'speechSynthesis' in window;
-  if(!tts) H.classList.add('no-tts');
-  D.addEventListener('click', function(e){
-    var b = e.target.closest('[data-say]'); if(!b || !tts) return;
-    speechSynthesis.cancel();
-    var u = new SpeechSynthesisUtterance(b.dataset.say), v = speechSynthesis.getVoices().find(function(x){ return /^de/i.test(x.lang); });
-    u.lang = 'de-DE'; u.rate = .88; if(v) u.voice = v;
-    b.classList.add('on'); u.onend = u.onerror = function(){ b.classList.remove('on'); };
-    speechSynthesis.speak(u);
-  });
 
   /* rail and section chips */
   var secs = $$('section.sec'), chips = $$('#chips .chip'), rail = $('#rail'), thumb = $('#railThumb'), fill = $('#railFill'), box = $('#railTicks'), tt = $('.tom', thumb), cur = -2;
@@ -567,77 +511,115 @@ document.addEventListener('DOMContentLoaded', function(){
   ['pointerup','pointercancel'].forEach(function(n){ thumb.addEventListener(n, function(){ rail.classList.remove('drag'); }); });
   layout(); onScroll();
 
-  /* reveals */
+  /* living mascot: blinks, jumps when touched */
+  var toms = $$('.tom[data-face]'), NEXT = {happy:'wow', sparkle:'blush', wink:'happy', blush:'sparkle', sad:'happy', wow:'wink'};
+  function hop(t){ if(A) G.timeline().to(t, {scaleY:.8, scaleX:1.14, transformOrigin:'50% 100%', duration:.1}).to(t, {y:-26, scaleY:1.08, scaleX:.95, duration:.22, ease:'power2.out'}).to(t, {y:0, scale:1, duration:.5, ease:'bounce.out', clearProps:'transform'}); }
+  toms.forEach(function(t){ if(t.closest('.rail')) return; t.onclick = function(){ setFace(t, NEXT[t.dataset.face]); hop(t); }; });
+  if(A) (function blink(){ var t = toms[Math.floor(Math.random()*toms.length)], f = $('.face', t); if(f) G.to(f, {scaleY:.12, svgOrigin:'58 62', duration:.07, yoyo:true, repeat:1}); G.delayedCall(.5, blink); })();
+  $('#ctom').innerHTML = '<ellipse cx="84" cy="22" rx="9" ry="16" transform="rotate(18 84 22)" fill="#FF6B5B"/><ellipse cx="99" cy="35" rx="8" ry="14" transform="rotate(64 99 35)" fill="#FF6B5B"/><circle cx="58" cy="66" r="46" fill="#FF6B5B"/><g class="face tom">' + FACE.sad + '</g>';
+
+  /* the shelf: things fly from the tray */
+  var NM = {a:{kurs:'Nicos Weg', kart:'Anki', audio:'Slow German', slov:'PONS', tetr:'Фразы о себе'}, b:{kurs:'vhs-Lern\u00adportal', kart:'Anki', audio:'Easy German', slov:'Duden', tetr:'Дневник ошибок'}};
+  var lv = 'a', on = {}, busy = {}, touched = false, play = $('#play'), obs = $$('[data-ob]');
+  function drawShelf(){
+    var n = 0;
+    obs.forEach(function(b){ var k = b.dataset.ob; b.setAttribute('aria-pressed', !!on[k]); $('[data-nm='+k+']').textContent = on[k] ? NM[lv][k] : ''; $('[data-tr='+k+']').classList.toggle('gone', !!on[k] || !!busy[k]); if(on[k]) n++; });
+    $('#shN').textContent = n === 5 ? 'Полка собрана' : n ? n + ' из 5' : 'Нажимай на вещи';
+    setFace($('#shTom'), n === 5 ? 'sparkle' : n > 2 ? 'wink' : n ? 'happy' : 'sad');
+    $('#tray').classList.toggle('done', n === 5);
+    return n;
+  }
+  function party(){
+    hop($('#shTom')); if(!A) return;
+    var r = play.getBoundingClientRect(), c = ['#FF6B5B','#3F3BE0','#DDF35E','#C6B6F3'];
+    for(var i = 0; i < 28; i++){ var d = D.createElement('i'); d.className = 'conf'; d.style.background = c[i%4]; play.appendChild(d); G.fromTo(d, {x:0, y:0, scale:0}, {x:G.utils.random(-r.width/2, r.width/2), y:G.utils.random(-200, 240), rotation:G.utils.random(-400, 400), scale:1, duration:G.utils.random(.9, 1.6), ease:'power3.out', onComplete:function(){ this.targets()[0].remove(); }}); G.to(d, {opacity:0, delay:.8, duration:.4}); }
+    G.fromTo('#play > .btn', {scale:1}, {scale:1.04, yoyo:true, repeat:3, duration:.16, clearProps:'transform'});
+  }
+  function put(k){
+    if(on[k] || busy[k]) return;
+    function land(){ busy[k] = false; on[k] = true; var n = drawShelf(); if(A) G.from($('[data-nm='+k+']'), {y:-14, scale:.5, duration:.45, ease:'back.out(2.4)', clearProps:'transform'}); if(n === 5) party(); }
+    if(!A){ land(); return; }
+    busy[k] = true;
+    var from = $('[data-tr='+k+'] svg').getBoundingClientRect(), to = $('[data-ob='+k+'] .gh').getBoundingClientRect(), p = play.getBoundingClientRect(), s = Math.min(to.width, to.height), f = $('[data-tr='+k+'] svg').cloneNode(true);
+    f.setAttribute('class', 'fly'); f.style.width = f.style.height = s + 'px'; play.appendChild(f);
+    var x1 = from.left - p.left + from.width/2 - s/2, y1 = from.top - p.top + from.height/2 - s/2, x2 = to.left - p.left + to.width/2 - s/2, y2 = to.top - p.top + to.height/2 - s/2;
+    drawShelf();
+    G.timeline({onComplete:function(){ f.remove(); land(); }}).set(f, {x:x1, y:y1, scale:from.width/s}).to(f, {motionPath:{path:[{x:x1, y:y1}, {x:(x1 + x2)/2 + (x2 > x1 ? -30 : 30), y:Math.min(y1, y2) - 46}, {x:x2, y:y2}], curviness:1.4}, scale:1, duration:.62, ease:'power2.inOut'}).to(f, {rotation:360, duration:.62, ease:'power1.inOut'}, 0);
+  }
+  $$('[data-tr]').forEach(function(b){ b.onclick = function(){ touched = true; put(b.dataset.tr); }; });
+  obs.forEach(function(b){ b.onclick = function(){ touched = true; var k = b.dataset.ob; if(on[k]){ on[k] = false; drawShelf(); } else put(k); }; });
+  $$('[data-lv]').forEach(function(b){ b.onclick = function(){
+    touched = true; lv = b.dataset.lv;
+    $$('[data-lv]').forEach(function(x){ x.setAttribute('aria-pressed', x === b); }); $$('[data-cv]').forEach(function(x){ x.classList.toggle('on', x.dataset.cv === lv); });
+    drawShelf(); if(A) G.fromTo('[data-nm]', {rotationX:-90}, {rotationX:0, duration:.5, ease:'back.out(2)', stagger:.05, clearProps:'transform'});
+  }; });
+  drawShelf();
+  if(!reduce) new IntersectionObserver(function(es, io){ if(!es[0].isIntersecting) return; io.disconnect(); setTimeout(function(){ if(!touched) put('kurs'); }, 500); }, {threshold:.6}).observe(play);
+
+  /* platform screens */
+  var pt = 0, hold = false, tabs = $$('[data-t]'), shots = $$('[data-p]');
+  function screen(i){
+    if(i === pt) return; var old = $('[data-p="'+pt+'"]'), nw = $('[data-p="'+i+'"]'); pt = i;
+    tabs.forEach(function(b, k){ b.setAttribute('aria-pressed', k === i); }); $('#pcap').textContent = tabs[i].dataset.cap;
+    if(!A){ shots.forEach(function(s){ s.classList.toggle('on', s === nw); }); return; }
+    G.killTweensOf(shots); shots.forEach(function(s){ s.classList.toggle('on', s === nw || s === old); G.set(s, {zIndex:s === nw ? 2 : 1, xPercent:0}); });
+    if(nw) G.fromTo(nw, {xPercent:100}, {xPercent:0, duration:.6, ease:'power3.inOut', onComplete:function(){ if(old) old.classList.remove('on'); }}); else if(old){ G.set(old, {zIndex:3}); G.to(old, {xPercent:-100, duration:.6, ease:'power3.inOut', onComplete:function(){ old.classList.remove('on'); }}); }
+    G.fromTo('#pcap', {x:24}, {x:0, duration:.5, ease:'power3.out'}); G.fromTo($('svg', tabs[i]), {y:-12, rotation:-12}, {y:0, rotation:0, duration:.6, ease:'bounce.out'});
+  }
+  tabs.forEach(function(b, i){ b.onclick = function(){ hold = true; screen(i); }; });
+  var seen = false; new IntersectionObserver(function(es){ seen = es[0].isIntersecting; }, {threshold:.5}).observe($('#pad'));
+  if(!reduce) setInterval(function(){ if(seen && !hold && !D.hidden) screen((pt + 1)%4); }, 2800);
+
+  /* motion, each block in its own way */
   if(A){
-    $$('.mega').forEach(function(h){
-      G.from(h, {y:34, rotation:1.5, duration:.8, ease:'power3.out', scrollTrigger:{trigger:h, start:'top 92%', once:true}});
-      G.from($$('.hl', h), {rotation:-12, scale:1.15, duration:1, ease:'elastic.out(1,.5)', delay:.2, scrollTrigger:{trigger:h, start:'top 92%', once:true}});
-    });
-    G.set('.rv', {y:40});
-    ScrollTrigger.batch('.rv', {start:'top 96%', once:true, onEnter:function(b){ G.to(b, {y:0, duration:.9, ease:'power3.out', stagger:.08, clearProps:'transform'}); }});
-  } else { $$('.rv').forEach(function(e){ e.classList.add('in'); }); }
+    H.classList.add('anim'); layout();
+    G.from('.bm', {y:function(i, e){ return -e.parentNode.clientHeight - 80 - i*14; }, rotation:function(){ return G.utils.random(-220, 220); }, duration:1.1, ease:'bounce.out', stagger:.035, delay:.25});
+    $('#hcard').addEventListener('pointerdown', function(){ G.to('.bm', {y:function(){ return G.utils.random(-130, -30); }, x:function(){ return G.utils.random(-26, 26); }, rotation:'+=' + 60, duration:.3, ease:'power2.out', stagger:.008, overwrite:true, onComplete:function(){ G.to('.bm', {y:0, x:0, rotation:0, duration:.8, ease:'bounce.out', stagger:.008}); }}); });
+    G.to('.hphone', {y:-34, rotation:3, ease:'none', scrollTrigger:{trigger:'#hcard', start:'top top', end:'bottom top', scrub:.4}});
+    G.to('.tri', {rotation:40, ease:'none', scrollTrigger:{trigger:'#hcard', start:'top 80px', end:'bottom top', scrub:.4}});
 
-  /* story */
-  var phones = $$('#storyRow .phone'), dots = $$('#storyDots i');
-  phones.forEach(function(ph){
-    var chat = $('.chat', ph), msgs = $$('.msg', chat), shown = false;
-    if(reduce){ msgs.forEach(function(m){ m.classList.add('v'); }); return; }
-    new IntersectionObserver(function(es){ if(shown || !es[0].isIntersecting) return; shown = true;
-      msgs.forEach(function(m, i){
-        setTimeout(function(){ chat.classList.add('typingon'); }, i*900);
-        setTimeout(function(){ chat.classList.remove('typingon'); m.classList.add('v'); if(A) G.from(m, {scale:.6, y:14, duration:.5, ease:'back.out(2)'}); }, i*900 + 500);
+    D.fonts.ready.then(function(){
+      $$('h2.mega').forEach(function(h, i){
+        if(h.closest('#carry')) return;
+        var sp = new SplitText(h, {type:'words'}), how = [{y:44, rotation:8}, {x:-50, skewX:12}, {scale:.3, y:20}][i%3];
+        G.from(sp.words, Object.assign({duration:.7, ease:'back.out(1.8)', stagger:.07, scrollTrigger:{trigger:h, start:'top bottom', once:true}}, how));
+        G.from($$('.hl', h), {rotation:-14, duration:1.1, ease:'elastic.out(1,.45)', scrollTrigger:{trigger:h, start:'top bottom', once:true}});
       });
-    }, {threshold:.4}).observe(ph);
-  });
-  $$('[data-next]').forEach(function(b){ b.onclick = function(){ var k = +b.dataset.next; phones.forEach(function(p, i){ p.classList.toggle('cur', i === k); }); dots.forEach(function(d, i){ d.classList.toggle('on', i === k); }); if(A) G.from(phones[k], {x:60, rotation:3, duration:.6, ease:'power3.out', clearProps:'transform'}); }; });
+    });
 
-  /* shelf: level and marks */
-  var NM = {a:{kurs:'Nicos Weg', kart:'Anki', audio:'Slow German', slov:'PONS', tetr:'О себе'}, b:{kurs:'vhs', kart:'Anki', audio:'Easy German', slov:'Duden', tetr:'Ошибки'}};
-  var cks = $$('[data-ck]'), obs = $$('[data-ob]');
-  function draw(){
-    var n = obs.filter(function(b){ var on = !!S.c[b.dataset.ob]; b.setAttribute('aria-pressed', on); return on; }).length;
-    $('#shN').textContent = n === 5 ? 'Полка собрана' : 'Стоит ' + n + ' из 5';
-    setFace($('#shTom'), n === 5 ? 'sparkle' : n ? 'happy' : 'sad');
-    cks.forEach(function(c){ c.checked = !!S.c[c.dataset.ck]; });
-    var w = $$('#wk input').filter(function(c){ return c.checked; }).length;
-    $('#wkT').textContent = w === 7 ? 'Неделя закрыта. Полка работает' : w ? 'Готово ' + w + ' из 7' : 'Отметь первый день';
-    setFace($('#wkTom'), w === 7 ? 'wow' : w ? 'sparkle' : 'happy');
-  }
-  function mark(k, on){ if(on) S.c[k] = 1; else delete S.c[k]; save(); draw(); }
-  cks.forEach(function(c){ c.onchange = function(){ mark(c.dataset.ck, c.checked); }; });
-  obs.forEach(function(b){ b.onclick = function(){ mark(b.dataset.ob, !S.c[b.dataset.ob]); }; });
-  function level(l){
-    S.lv = l === 'b' ? 'b' : 'a';
-    $$('[data-lv]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lv === S.lv); });
-    $$('[data-l]').forEach(function(r){ r.classList.toggle('on', r.dataset.l === S.lv); });
-    $$('[data-nm]').forEach(function(b){ b.textContent = NM[S.lv][b.dataset.nm]; });
-  }
-  $$('[data-lv]').forEach(function(b){ b.onclick = function(){ level(b.dataset.lv); save(); if(A) G.fromTo('[data-ob] .it svg', {y:-12}, {y:0, duration:.5, ease:'bounce.out', stagger:.05, clearProps:'transform'}); }; });
-  level(S.lv); draw();
+    /* courier: scroll carries one word through five places */
+    var OR = ['audio','slov','kart','kurs','tetr'], TX = ['Услышала в подкасте','Нашла в словаре','Вбила в карточки','Проверила в курсе','Выписала в тетрадь'], step = -1, rn = $('#rn'), rt = $('#rt'), co = '#cour';
+    function say(i){ if(i === step) return; step = i; rn.textContent = i > 4 ? 1 : i + 1; rt.textContent = i > 4 ? 'место для слова, карточки и темы' : TX[i]; G.fromTo(rn, {scale:1.5}, {scale:1, duration:.35, ease:'back.out(2)'}); G.fromTo(rt, {x:16}, {x:0, duration:.3, ease:'power3.out'}); $('#ctom .face').innerHTML = i > 4 ? FACE.sparkle : i > 2 ? FACE.sad : FACE.happy; }
+    G.set('#tab', {scale:.2, opacity:0, svgOrigin:'180 208'}); G.set(co, {x:126, y:74}); say(0);
+    var tl = G.timeline({defaults:{ease:'none'}, scrollTrigger:{trigger:'#carry', start:'top 58px', end:'bottom bottom', scrub:.5}, onUpdate:function(){ var t = tl.time(); say(t > 5.1 ? 5 : Math.min(4, Math.floor(t + .25))); }});
+    for(var i = 0; i < 5; i++){
+      tl.fromTo('[data-so='+OR[i]+'] use', {scale:1, transformOrigin:'50% 100%'}, {scale:1.18, duration:.14, yoyo:true, repeat:1, immediateRender:false}, i + .02);
+      if(i < 4) tl.to(co, {motionPath:{path:$('#sg'+i).getAttribute('d')}, duration:.7, ease:'power1.inOut'}, i + .3);
+    }
+    tl.to('#road', {opacity:0, duration:.2}, 4.6)
+      .to('[data-so=audio]', {x:124, y:130, scale:.15, opacity:0, transformOrigin:'50% 50%', duration:.5, ease:'power2.in'}, 4.7)
+      .to('[data-so=kart]', {x:122, y:-6, scale:.15, opacity:0, transformOrigin:'50% 50%', duration:.5, ease:'power2.in'}, 4.78)
+      .to('[data-so=kurs]', {x:-122, y:-48, scale:.15, opacity:0, transformOrigin:'50% 50%', duration:.5, ease:'power2.in'}, 4.86)
+      .to('#tab', {scale:1, opacity:1, duration:.5, ease:'back.out(1.7)'}, 5)
+      .to(co, {x:180, y:104, duration:.6, ease:'power2.inOut'}, 4.85)
+      .to('[data-so=slov]', {y:200, x:-8, duration:.5, ease:'power2.inOut'}, 4.95).to('[data-so=tetr]', {y:-44, duration:.5, ease:'power2.inOut'}, 4.95)
+      .to({}, {duration:.5}, 5.6);
+    G.to('#cin', {y:-5, duration:.22, yoyo:true, repeat:-1, ease:'sine.inOut'});
 
-  /* two weeks rule */
-  var days = $('#days'), book = $('.dsh svg');
-  function dust(){
-    var n = +days.value, d = n%10, w = d === 1 && n !== 11 ? 'день' : d > 1 && d < 5 && (n < 11 || n > 14) ? 'дня' : 'дней', off = n >= 14;
-    days.style.setProperty('--p', n/21*100 + '%');
-    book.style.transform = off ? 'translate(58px,-6px) rotate(74deg)' : 'rotate(' + n*1.1 + 'deg)'; book.style.opacity = off ? .45 : 1;
-    $('#dsay').textContent = n === 0 ? 'Сегодня. Пусть стоит.' : off ? n + ' ' + w + ' назад. Снимай с полки.' : n + ' ' + w + ' назад. Пока стоит.';
-    days.setAttribute('aria-valuetext', $('#dsay').textContent);
-  }
-  days.oninput = dust; dust();
+    /* sorting: one heap, two shelves */
+    G.timeline({scrollTrigger:{trigger:'#vs2', start:'top 72%', once:true}}).from('.side', {scaleY:.85, transformOrigin:'50% 100%', duration:.5, ease:'back.out(1.6)', stagger:.08}, 0)
+      .from('.vo', {x:function(i, e){ var r = e.getBoundingClientRect(), p = $('#vs2').getBoundingClientRect(); return p.left + p.width/2 - r.left - r.width/2; }, y:function(i, e){ return $('#vs2').getBoundingClientRect().top - e.getBoundingClientRect().top - 30; }, rotation:function(i){ return i*50 - 120; }, scale:.6, duration:.9, ease:'back.out(1.3)', stagger:.12}, 0);
 
-  /* one word, two routes */
-  var RT = {
-    s:[['audio','Услышала в подкасте'],['slov','Открыла словарь, нашла перевод'],['kart','Вбила в Anki: слово, перевод, пример'],['kurs','Вернулась в курс за грамматикой'],['tetr','Выписала фразу в тетрадь']],
-    r:[['','Открыла слова по теме: перевод и озвучка рядом'],['','Добавила в карточки, повторение по интервалам'],['tetr','Выписала фразу в тетрадь']]
-  };
-  function route(k){
-    $$('[data-r]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.r === k); });
-    $('#rl').innerHTML = RT[k].map(function(x){ return '<li>' + (x[0] ? '<svg class="pi" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-'+x[0]+'"/></svg>' : '<img src="media/logo.webp" width="46" height="46" alt="Stellas">') + '<span>' + x[1] + '</span></li>'; }).join('');
-    $('#rn').textContent = RT[k].length; $('#rt').textContent = k === 's' ? 'шагов и пять разных мест на одно слово' : 'шага: платформа и твоя тетрадь';
+    G.fromTo('#pad', {rotation:-7, y:50}, {rotation:0, y:0, ease:'none', scrollTrigger:{trigger:'#pad', start:'top bottom', end:'top 25%', scrub:.5}});
+    $$('[data-n]').forEach(function(b){ var o = {v:0}, n = +b.dataset.n; ScrollTrigger.create({trigger:b, start:'top 94%', once:true, onEnter:function(){ G.to(o, {v:n, duration:1.3, ease:'power2.out', onUpdate:function(){ b.textContent = Math.round(o.v) + '+'; }}); }}); });
+    G.from('.rvw', {x:function(i){ return i ? 170 : -170; }, rotation:function(i){ return i ? 14 : -14; }, duration:.9, ease:'back.out(1.4)', stagger:.18, scrollTrigger:{trigger:'.revs', start:'top 80%', once:true}});
+    var pb = {v:40}; G.set('#ps', {'--x':0});
+    G.timeline({scrollTrigger:{trigger:'.prices', start:'top 82%', once:true}}).from('.pr', {rotationX:-55, y:50, transformOrigin:'50% 100%', duration:.8, ease:'back.out(1.6)', stagger:.12}, 0)
+      .to('#ps', {'--x':1, duration:.4, ease:'power2.out'}, .6).to(pb, {v:30, duration:.8, ease:'power1.inOut', onUpdate:function(){ $('#pb').textContent = Math.round(pb.v); }}, .6).from('.fl2', {scale:0, rotation:-30, duration:.6, ease:'back.out(3)'}, .8);
+    G.from('.faq details', {x:function(i){ return i%2 ? 40 : -40; }, duration:.6, ease:'power3.out', stagger:.08, scrollTrigger:{trigger:'.faq', start:'top 92%', once:true}});
+    ScrollTrigger.create({trigger:'#emos', start:'top 96%', onEnter:function(){ $$('#emos .tom').forEach(function(t, i){ G.delayedCall(i*.12, hop, [t]); }); }});
+    var fb = new SplitText('.ty .big', {type:'chars'}); G.from(fb.chars, {y:90, rotation:20, duration:.7, ease:'back.out(2)', stagger:.06, scrollTrigger:{trigger:'.ty', start:'top 70%', once:true}});
   }
-  $$('[data-r]').forEach(function(b){ b.onclick = function(){ route(b.dataset.r); if(A) G.from('#rl li', {x:-26, rotation:-2, duration:.5, ease:'back.out(1.6)', stagger:.07, clearProps:'transform'}); }; });
-  route('s');
 
   /* lightbox */
   var lb = $('#lb'), li = $('#lbi');
